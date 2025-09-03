@@ -1,0 +1,15 @@
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\bin\Debug\net9.0\GrupBy.exe
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\bin\Debug\net9.0\GrupBy.deps.json
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\bin\Debug\net9.0\GrupBy.runtimeconfig.json
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\bin\Debug\net9.0\GrupBy.dll
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\bin\Debug\net9.0\GrupBy.pdb
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\obj\Debug\net9.0\GrupBy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\obj\Debug\net9.0\GrupBy.AssemblyInfoInputs.cache
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\obj\Debug\net9.0\GrupBy.AssemblyInfo.cs
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\obj\Debug\net9.0\GrupBy.csproj.CoreCompileInputs.cache
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\obj\Debug\net9.0\GrupBy.sourcelink.json
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\obj\Debug\net9.0\GrupBy.dll
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\obj\Debug\net9.0\refint\GrupBy.dll
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\obj\Debug\net9.0\GrupBy.pdb
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\obj\Debug\net9.0\GrupBy.genruntimeconfig.cache
+C:\Users\giorgitugushi\Desktop\LINQ_2025\GrupBy\GrupBy\obj\Debug\net9.0\ref\GrupBy.dll
