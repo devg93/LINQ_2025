@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GrupBy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a335de33114fcd72bfbd90268782303d68c77ace")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e5e164092fe130b3e3e7519b2ab308fd72281af3")]
 [assembly: System.Reflection.AssemblyProductAttribute("GrupBy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GrupBy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

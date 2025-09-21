@@ -35,6 +35,41 @@ namespace LinqGroupByExample
                 new Student { Id = 5, Name = "ეკა", Age = 20, Faculty = "მათემატიკა" },
                 new Student { Id = 6, Name = "ვაჟა", Age = 22, Faculty = "ინფორმატიკა" }
             };
+            
+            
+            var res =students.GroupBy(k=>k.Faculty).
+                Select(n=>new
+            {
+                n = n.Key,
+                 Count = n.Count(),
+                 stu=n.Where(x=>x.Age<21).Select(s=>new
+                 {
+                     Name=s.Name,
+                     Age=s.Age,
+                     Faculty=s.Faculty,
+                 }).ToList(),
+                Items=n.ToList(),
+                
+                AverageAge = n.Average(s => s.Age)
+                
+            });
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
 
             // დაჯგუფება ფაკულტეტის მიხედვით
             var studentsByFaculty = students.GroupBy(s => s.Faculty);
