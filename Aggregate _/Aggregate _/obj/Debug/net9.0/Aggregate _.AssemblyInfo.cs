@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Aggregate _")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8c74d78aa5a3f65f96c536468e1225fa23685f10")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b2856a97c7fc2be7059fb5fd67366c89b1a4a103")]
 [assembly: System.Reflection.AssemblyProductAttribute("Aggregate _")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Aggregate _")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
